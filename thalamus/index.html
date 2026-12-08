@@ -1,5 +1,14 @@
 <!DOCTYPE html>
 <meta charset="utf-8">
-<title>Redirecting to https://varsius.github.io/thalamus/</title>
-<meta http-equiv="refresh" content="0; URL=https://varsius.github.io/thalamus/">
-<link rel="canonical" href="https://varsius.github.io/thalamus/">
+<title>Redirecting...</title>
+<script>
+  const destination = "https://varsius.github.io/thalamus/";
+
+  const path = window.location.pathname;
+  const query = window.location.search;
+  const hash = window.location.hash;
+
+  window.location.replace(
+    destination + path + query + hash
+  );
+</script>
