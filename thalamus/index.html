@@ -2,13 +2,10 @@
 <meta charset="utf-8">
 <title>Redirecting...</title>
 <script>
-  const destination = "https://varsius.github.io/thalamus/";
+    const redirectLocation = window.location.href.replace(
+        "henrichter-sap.github.io/thalamus",
+        "varsius.github.io/thalamus"
+    );
 
-  const path = window.location.pathname;
-  const query = window.location.search;
-  const hash = window.location.hash;
-
-  window.location.replace(
-    destination + path + query + hash
-  );
+    window.location.replace(redirectLocation);
 </script>
